@@ -1,0 +1,15 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "frequent_ores:frequent_coal"
+    },
+    "count": 35,
+    "replace_rules": [
+      {
+        "places_block": "minecraft:coal_ore",
+        "search_volume": 18
+      }
+    ]
+  }
+}

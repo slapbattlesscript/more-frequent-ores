@@ -1,0 +1,15 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "frequent_ores:frequent_diamond"
+    },
+    "count": 20,
+    "replace_rules": [
+      {
+        "places_block": "minecraft:diamond_ore",
+        "search_volume": 14
+      }
+    ]
+  }
+}
